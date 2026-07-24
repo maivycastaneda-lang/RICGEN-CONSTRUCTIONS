@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Responsive Design</title>
+    <style>
+        /* Base Reset & Variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        :root {
+            --primary: #10295f;
+            --dark: #1e293b;
+            --light: #9ca2a8;
+            --text: #334155;
+        }
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar Layout */
+        header {
+            background-color: rgb(130, 164, 202);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+             }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--primary);
+        }
+         /* Hero Banner Section Layout */
+        .hero {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 6rem 2rem;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        .btn {
+            display: inline-block;
+            background-color: white;
+            color: var(--primary);
+            padding: 0.75rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+         /* Responsive Columns Grid Layout */
+        .services {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+        .services-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 2rem;
+            color: var(--dark);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+             }
+        .card {
+            background: white;
+            padding: 2.5rem 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            text-align: center;
+        }
+        .card h3 {
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+         /* Footer Layout */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        /* Media Queries for Viewport Responsiveness */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+             .hero h1 {
+                font-size: 2.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">RICGEN CONSTRUCTION</div>
+            <nav>
+                 <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner Showcase Section -->
+    <section class="hero" id="home">
+        <h1>Ricgen Constructions</h1>
+        <p>Located at Naic street Purok 3 Osorio Trece Martires City Cavite.</p>
+        <a href="#services" class="btn">Explore Features</a>
+    </section>
+     <!-- Content Feature Block Grid -->
+    <section class="services" id="services">
+        <h2 class="services-title">Core Architecture Features</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Mission</h3>
+                <p>Ensure clients Satisfaction through Quality Construction Services that are time Efficient, cost-reliable and bounded by competent value, while building progress and empowering our people with the Ricgen Spirit and strenghtened core values.</p>
+            </div>
+            <div class="card">
+                <h3>Vission</h3>
+                <p>Sustain Development and embrace favorable standing as to wrok quality, expertise and Commendable standard which bring high satisfactions to our partnerns and clients.</p>
+            </div>
+            <div class="card">
+                <h3>Ricgen Constructions</h3>
+                <p>Contact Us at Viber 09937577016 </p>
+            </div>
+             <!-- Hero Banner Showcase Section -->
+    </section>
+     <!-- Footer Area Section -->
+    <footer>
+        <p>&copy; 2026 BrandName Web Architecture Studios. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
